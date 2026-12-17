@@ -4,9 +4,9 @@
        width="100%">
 </p>
 
-# WYRD Lab: WEAVE Your Research & Development
+# WYRD Lab: `W`EAVE `Y`our `R`esearch & `D`evelopment
 
-**W**orkflows for **E**ngineering, **A**nalysis, **V**irtualization & **E**xperimentation.
+`W`orkflows for `E`ngineering, `A`nalysis, `V`irtualization & `E`xperimentation.
 
 - Open-source tools for engineering, modeling, simulation, visualization, and experimentation.
 - Building reusable, modular, extensible, and interoperable tools that work independently and become more powerful when connected.
